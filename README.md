@@ -1,7 +1,10 @@
 # JERRY BREDA JR
+
+**Texas Southern University '23**
+
 My most used languages are:
 
-* Python (using pandas, matplotlib, numpy)
+* Python
 * C++/C
 * R 
 * SQL
